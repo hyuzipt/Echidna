@@ -91,8 +91,6 @@ show 5.mp4
 
 [Open an issue](https://github.com/hyuzipt/Echidna/issues) with the full file name. Or add the name with the right answer to [`tests/names.txt`](tests/names.txt) and run `cargo test`. A fix should help with a way of naming files, not with just one show.
 
-## Thanks
-
-To [Habari](https://github.com/5rahim/habari), which showed how well this can work. Echidna is written from scratch and shares no code with it.
+---
 
 Made for [Koushin](https://github.com/hyuzipt/Koushin), which shows the anime you're watching on Discord and AniList. [MIT licensed](LICENSE).
