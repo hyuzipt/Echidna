@@ -1,0 +1,263 @@
+# File names the parser has to read right, one per line:
+#
+#   title | season | episode | year | file name
+#
+# Season, episode and year stay empty when the name doesn't say them.
+#
+#   - The title is the show's name, without season or year. Words that make it
+#     another entry on AniList stay in it: OVA, Movie, Part 2, IV, R2.
+#   - Two episodes in one file: the first one.
+#   - Upper case and punctuation don't matter.
+#
+# The groups are made up. When Echidna reads a name wrong, add it here.
+
+## Fansub style
+Sousou no Frieren||5|| [Kumo] Sousou no Frieren - 05 (1080p) [A1B2C3D4].mkv
+Sousou no Frieren||5|| [Kumo] Sousou no Frieren - 05v2 (1080p) [A1B2C3D4].mkv
+Dungeon Meshi||24|| [Kumo] Dungeon Meshi - 24 END [1080p][HEVC].mkv
+Bocchi the Rock!||8|| [Tsuki-Raws] Bocchi the Rock! - 08 [1080p][Multiple Subtitle][0F1E2D3C].mkv
+Kusuriya no Hitorigoto||12|| [Kumo] Kusuriya no Hitorigoto - 12 (WEB 1080p HEVC AAC) [Dual-Audio].mkv
+Yuru Camp||3|| [Hoshi]_Yuru_Camp_-_03_[BD_1080p_FLAC][99887766].mkv
+Yuru Camp||3|| [Hoshi]_Yuru_Camp_-_03v3_[BD_1080p_FLAC][99887766].mkv
+Shirobako||17|| [Hoshi] Shirobako - 17 [BD 1920x1080 x265 10Bit Opus].mkv
+Hibike! Euphonium||9|| [Hoshi] Hibike! Euphonium 09 [BD 720p].mkv
+Violet Evergarden||10|| Violet Evergarden - 10 [1080p] [Hoshi].mkv
+Mushishi||20|| [Kumo] Mushishi - Episode 20 (DVD 480p).mkv
+Mushishi||20|| [Kumo] Mushishi - Ep. 20 - A Sea of Writings [DVD 480p].mkv
+Monster||66|| [Kumo-42] Monster - 66 (960x720 DVD AC3) [12345678].mkv
+Hyouka||18|| [Kumo] Hyouka - 18 (BD 1080p Hi10 FLAC) [20122012].mkv
+Kaguya-sama wa Kokurasetai||4|| [Kumo] Kaguya-sama wa Kokurasetai - 04 (1080p AV1) [Eng-Sub].mkv
+Hotarubi no Mori e|||| [Hoshi] Hotarubi no Mori e [BD 1080p FLAC].mkv
+Kanon||7|| (Tsuki) Kanon - 07 (DVD).avi
+Oshi no Ko||1|| [Kumo] [Oshi no Ko] - 01 (1080p) [B7C8D9E0].mkv
+Zankyou no Terror||2|| {Tsuki} Zankyou no Terror - 02 {1080p}.mkv
+
+## Seasons
+Spy x Family|2|7|| [Kumo] Spy x Family S2 - 07 (1080p) [1A2B3C4D].mkv
+Spy x Family|2|7|| [Kumo] Spy x Family S2 - 07v2 (1080p) [1A2B3C4D].mkv
+Spy x Family|2|7|| [Kumo] Spy x Family S02E07 (1080p).mkv
+Spy x Family|2|7|| [Kumo] Spy x Family S02E07v2 (1080p).mkv
+Spy x Family|2|7|| [Kumo] Spy x Family - S02E07v2 - (BD 1080p HEVC).mkv
+Spy x Family|2|7|| [Kumo] Spy x Family Season 2 - 07 [1080p].mkv
+Spy x Family|2|7|| [Kumo] Spy x Family 2nd Season - 07 [1080p].mkv
+Spy x Family|2|7|| [Kumo] Spy x Family Second Season - 07 [1080p].mkv
+Spy x Family|2|7|| Spy x Family 2x07 1080p.mkv
+Spy x Family|2|7|| spy x family s2e7.mp4
+Spy x Family|2|7|| Spy x Family S2 E7.mkv
+Spy x Family|2|7|| Spy x Family Season 2 Episode 7.mp4
+Spy x Family|2|7|| Spy x Family - Season 02 - Episode 07 [1080p].mkv
+Spy x Family Part 2||15|| [Kumo] Spy x Family Part 2 - 15 (1080p).mkv
+Shingeki no Kyojin|3|13|| [Kumo] Shingeki no Kyojin S3 - 13 [1080p].mkv
+Shingeki no Kyojin - The Final Season||6|| [Kumo] Shingeki no Kyojin - The Final Season - 06 (1080p).mkv
+Attack on Titan|4|28|| Attack on Titan S04E28 1080p WEB H264-TSUKI.mkv
+Overlord IV||5|| [Kumo] Overlord IV - 05 (1080p) [CAFE1234].mkv
+Kono Subarashii Sekai ni Shukufuku wo! 2||5|| [Kumo] Kono Subarashii Sekai ni Shukufuku wo! 2 - 05 [BD 1080p].mkv
+Code Geass Hangyaku no Lelouch R2||14|| [Hoshi] Code Geass Hangyaku no Lelouch R2 - 14 [BD 1080p].mkv
+Natsume Yuujinchou Shichi||2|| [Kumo] Natsume Yuujinchou Shichi - 02 (1080p).mkv
+Boku no Hero Academia|7|3|| [Kumo] Boku no Hero Academia (Season 7) - 03 (1080p).mkv
+Boku no Hero Academia|10|3|| [Kumo] Boku no Hero Academia S10 - 03 (1080p).mkv
+Re:ZERO -Starting Life in Another World-|3|9|| Re.ZERO.-Starting.Life.in.Another.World-.S03E09.1080p.CR.WEB-DL.AAC2.0.H.264-Tsuki.mkv
+Vinland Saga|2|1|| Vinland.Saga.S02E01.v2.1080p.WEB.x264-HOSHI.mkv
+Spy x Family|2|7|| [Kumo]_Spy_x_Family_S2_-_07_[1280x720][1A2B3C4D].mkv
+Spy x Family|2|7|| [Kumo]_Spy_x_Family_2nd_Season_-_07_[1A2B3C4D].mkv
+Spy x Family|2|7|| [Kumo]_Spy_x_Family_Season_2_Ep07_[1080p].mkv
+Spy x Family|2|7|| Spy x Family - 02x07.mkv
+Spy x Family|2|7|| [Kumo] Spy x Family S2 - 07 (32) (1080p).mkv
+
+## Scene and web releases
+Chainsaw Man|1|3|| Chainsaw.Man.S01E03.1080p.WEB-DL.AAC2.0.H.264-HOSHI.mkv
+Chainsaw Man|1|3|| Chainsaw.Man.S01E03.Meowys.Whereabouts.1080p.CR.WEB-DL.AAC2.0.H.264-HOSHI.mkv
+Chainsaw Man|1|3|| Chainsaw.Man.S01E03v2.1080p.WEB-DL.AAC2.0.H.264-HOSHI.mkv
+Chainsaw Man|1|3|| Chainsaw Man S01E03 Meowy's Whereabouts 1080p AMZN WEB-DL DDP5.1 H 264-HOSHI (Dual-Audio, Multi-Subs).mkv
+Solo Leveling|2|13|| Solo.Leveling.S02E13.MULTi.1080p.WEBRip.x265.10bit-HOSHI.mkv
+Delicious in Dungeon|1|5|| Delicious in Dungeon S01E05 2160p NF WEB-DL DDP5 1 HDR H 265-HOSHI.mkv
+Pluto|1|2|2023| Pluto.2023.S01E02.1080p.NF.WEB-DL.DDP5.1.Atmos.H.264-HOSHI.mkv
+Undead Unluck|1|1|| Undead.Unluck.S01E01E02.1080p.WEB.h264-HOSHI.mkv
+Undead Unluck|1|1|| Undead Unluck - S01E01-E02 - 1080p.mkv
+Cowboy Bebop|1|5|1998| Cowboy Bebop (1998) - S01E05 - Ballad of Fallen Angels (1080p BluRay x265 Hoshi).mkv
+Fullmetal Alchemist Brotherhood|1|64|2009| Fullmetal Alchemist Brotherhood (2009) - S01E64 [Bluray-1080p][FLAC 2.0][x264]-Hoshi.mkv
+Frieren Beyond Journey's End|1|11|2023| Frieren - Beyond Journey's End (2023) - S01E11 - 011 - Winter in the Northern Lands [WEBDL-1080p].mkv
+Ranking of Kings|1|23|| Ranking.of.Kings.S01E23.FINAL.1080p.BluRay.x264-HOSHI.mkv
+
+## Numbers in the title
+86||4|| [Kumo] 86 - 04 (1080p) [ABCDEF12].mkv
+86 Eighty-Six||4|| [Kumo] 86 - Eighty-Six - 04 [1080p].mkv
+86 Eighty-Six|1|4|| 86.EIGHTY-SIX.S01E04.1080p.BluRay.x264-HOSHI.mkv
+Mob Psycho 100||6|| [Kumo] Mob Psycho 100 - 06 [1080p].mkv
+Mob Psycho 100|3|6|| [Kumo] Mob Psycho 100 S3 - 06 (1080p).mkv
+Mob Psycho 100 II||6|| [Kumo] Mob Psycho 100 II - 06 [1080p].mkv
+Kaiju No. 8||2|| [Kumo] Kaiju No. 8 - 02 (1080p) [77665544].mkv
+Kaiju No 8|2|2|| Kaiju.No.8.S02E02.1080p.WEB-DL.H.264-HOSHI.mkv
+Zom 100 - Zombie ni Naru made ni Shitai 100 no Koto||9|| [Kumo] Zom 100 - Zombie ni Naru made ni Shitai 100 no Koto - 09 (1080p).mkv
+22-7||11|| [Kumo] 22-7 - 11 [1080p].mkv
+91 Days||12|| [Hoshi] 91 Days - 12 [BD 1080p].mkv
+07-Ghost||19|| [Hoshi] 07-Ghost - 19 [DVD].mkv
+11eyes||3|| [Hoshi]_11eyes_-_03_[1280x720].mkv
+3-gatsu no Lion||22|| [Kumo] 3-gatsu no Lion - 22 [1080p].mkv
+5-toubun no Hanayome||12|| [Kumo] 5-toubun no Hanayome - 12 [720p].mkv
+2.5-jigen no Ririsa||20|| [Kumo] 2.5-jigen no Ririsa - 20 (1080p).mkv
+Lv1 Maou to One Room Yuusha||7|| [Kumo] Lv1 Maou to One Room Yuusha - 07 (1080p).mkv
+Yamada-kun to Lv999 no Koi wo Suru||13|| [Kumo] Yamada-kun to Lv999 no Koi wo Suru - 13 (1080p).mkv
+Steins;Gate 0||21|| [Kumo] Steins;Gate 0 - 21 [1080p].mkv
+Mobile Suit Gundam 00|2|3|| [Kumo] Mobile Suit Gundam 00 S2 - 03 [BD].mkv
+Mobile Suit Gundam 0083 Stardust Memory||13|| [Hoshi] Mobile Suit Gundam 0083 Stardust Memory - 13 [BD 1080p].mkv
+Uchuu Senkan Yamato 2199||5|| [Hoshi] Uchuu Senkan Yamato 2199 - 05 [BD 1080p].mkv
+Uchuu Senkan Yamato 2202||26|| Uchuu Senkan Yamato 2202 - 26 [1080p].mkv
+Ranma 1-2|1|4|2024| Ranma.1-2.2024.S01E04.1080p.NF.WEB-DL.H.264-HOSHI.mkv
+Ranma 1-2||33|| [Hoshi] Ranma 1-2 - 33 [BD].mkv
+Cyborg 009||40|| [Tsuki] Cyborg 009 - 40 [DVD].mkv
+7th Time Loop||6|| [Kumo] 7th Time Loop - 06 (1080p).mkv
+Tokyo 24-ku||3|| [Kumo] Tokyo 24-ku - 03 (1080p).mkv
+Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo|2|1|| [Kumo] Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo S2 - 01 (1080p).mkv
+Fate Zero|2|12|| Fate.Zero.S02E12.1080p.BluRay.x265-HOSHI.mkv
+
+## Long shows
+One Piece||1071|| [Kumo] One Piece - 1071 (1080p) [5E6F7A8B].mkv
+One Piece||1080|| [Kumo] One Piece - 1080 (1080p) [5E6F7A8B].mkv
+One Piece||1071|| One.Piece.E1071.1080p.WEB.H264-TSUKI.mkv
+One Piece|21|1071|| One.Piece.S21E1071.1080p.WEB.H264-TSUKI.mkv
+Detective Conan||720|| [Tsuki] Detective Conan - 720 [720p].mkv
+Detective Conan||264|| [Tsuki] Detective Conan - 264 [x264].mkv
+Bleach||5|| Bleach.005.480p.x264-TSUKI.mkv
+Naruto Shippuuden||480|| [Tsuki] Naruto Shippuuden - 480 [480p].mkv
+Bleach||107|| Bleach.107.Canon.Cut.v2.480p.DVD.x264-TSUKI.mkv
+Bleach||107|| Bleach.107.v2.480p.DVD.x264-TSUKI.mkv
+Gintama||201|| Gintama 201.mkv
+Hunter x Hunter||100|2011| [Hoshi] Hunter x Hunter (2011) - 100 [BD 1080p].mkv
+Hunter x Hunter||148|2011| Hunter X Hunter 2011 - 148 (1080p).mkv
+
+## Years
+Fruits Basket||25|2019| [Kumo] Fruits Basket (2019) - 25 [1080p].mkv
+Trigun Stampede||2|| [Kumo] TRIGUN STAMPEDE - 02 [1080p].mkv
+Urusei Yatsura||30|2022| [Kumo] Urusei Yatsura (2022) - 30 (1080p).mkv
+Shaman King|1|8|2021| Shaman.King.2021.S01E08.1080p.NF.WEB-DL.mkv
+
+## Movies and OVAs
+Akira|||1988| Akira (1988) [BD 1080p HEVC].mkv
+Akira|||1988| Akira.1988.REMASTERED.2160p.UHD.BluRay.x265-HOSHI.mkv
+Koe no Katachi|||| [Hoshi] Koe no Katachi (BD 1080p FLAC) [DEADBEEF].mkv
+Suzume|||2022| Suzume.2022.1080p.BluRay.DDP5.1.x264-HOSHI.mkv
+One Piece Film Red|||| [Hoshi] One Piece Film Red [BD 1080p].mkv
+Evangelion 1.11 You Are (Not) Alone|||| [Hoshi] Evangelion 1.11 You Are (Not) Alone [BD 1080p].mkv
+Evangelion 3.0+1.0 Thrice Upon a Time|||2021| Evangelion.3.0+1.0.Thrice.Upon.a.Time.2021.1080p.BluRay.x264-HOSHI.mkv
+Kimetsu no Yaiba Movie - Mugen Ressha-hen|||| [Hoshi] Kimetsu no Yaiba Movie - Mugen Ressha-hen [BD 1080p].mkv
+Mob Psycho 100 OVA||2|| [Kumo] Mob Psycho 100 OVA - 02 [BD 1080p].mkv
+Hellsing Ultimate||10|| [Hoshi] Hellsing Ultimate - 10 [BD 1080p].mkv
+Black Lagoon OVA||3|| Black Lagoon OVA 3 [BD 1080p].mkv
+
+## Chinese and Japanese names
+葬送的芙莉蓮||5|| [雲字幕組][葬送的芙莉蓮][05][1080P][繁體].mp4
+Sousou no Frieren||5|| [Kumo字幕组] Sousou no Frieren [05][WebRip 1080p HEVC-10bit AAC][简繁内封字幕].mkv
+Sousou no Frieren||5|| [Kumo-Raws] Sousou no Frieren - 05 (Baha 1920x1080 AVC AAC MP4).mp4
+Sousou no Frieren||5|| [Kumo&Hoshi][Sousou no Frieren][05][BDRIP][1080P][H264_AAC].mkv
+葬送のフリーレン||5|| 葬送のフリーレン 第05話「死者の幻影」.mp4
+葬送のフリーレン||5|| 【Kumo】葬送のフリーレン #05 (1280x720 x264 AAC).mp4
+進撃の巨人|2|3|| 進撃の巨人 Season 2 第3話.mkv
+
+## Special numbers
+Gate||0|| [Kumo] Gate - 00 [1080p].mkv
+Sword Art Online II||14.5|| [Kumo] Sword Art Online II - 14.5 [720p].mkv
+Durarara!!||12.5|| [Hoshi]_Durarara!!_-_12.5_[BD_1080p].mkv
+Bakemonogatari||1|| [Hoshi] Bakemonogatari - 01-02 [BD 1080p].mkv
+Haikyuu!!||5|| [Kumo] Haikyuu!! - 05 of 25 [720p].mkv
+
+## Renamed by hand
+Naruto||5|| naruto 5.mp4
+Naruto||5|| naruto ep 5.mp4
+Naruto||5|| Naruto Episode 5.mkv
+Naruto||5|| Naruto - E05.mkv
+Naruto||5|| Naruto_05.avi
+Naruto||5|| Naruto #5.mkv
+Death Note|1|5|| Death Note S01E05.mkv
+Death Note|1|5|| death.note.s01e05.mkv
+Death Note|1|5|| Death Note - S1E05 - Tactics.mkv
+Death Note||5|| 05 - Death Note.mkv
+Death Note||5|| 05. Death Note.mkv
+Your Name|||| your name.mp4
+K-ON!||9|| K-ON! - 09.mkv
+K||9|| [Kumo] K - 09 [720p].mkv
+R.O.D the TV||4|| [Tsuki] R.O.D the TV - 04 [DVD].mkv
+.hack SIGN||12|| [Tsuki] .hack SIGN - 12 [DVD].mkv
+S.A.C. 2045||7|| [Kumo] S.A.C. 2045 - 07 [1080p].mkv
+
+## More styles
+Sousou no Frieren|2|4|| [Kumo] Sousou no Frieren 2nd Season - 04 [1080p CR WEB-DL AVC AAC][MultiSub][1A2B3C4D].mkv
+Jujutsu Kaisen|3|2|| Jujutsu.Kaisen.S03E02.REPACK.1080p.CR.WEB-DL.JPN.AAC2.0.H.264.ESub-HOSHI.mkv
+Jujutsu Kaisen|2|17|| Jujutsu Kaisen - S02E17 - Thunderclap, Part 2.mkv
+Dr. Stone|4|3|| [Kumo] Dr. Stone S4 - 03 (1080p).mkv
+Dr. STONE New World||18|| [Kumo] Dr. STONE - New World - 18 [1080p].mkv
+Bleach Sennen Kessen-hen||26|| [Kumo] Bleach - Sennen Kessen-hen - 26 [1080p].mkv
+Mashle|2|1|| [Kumo] Mashle S02 - 01 - Mash Burnedead and the Divine Visionary [1080p].mkv
+Clannad After Story||22|| [Hoshi] Clannad - After Story - 22 [BD 1080p].mkv
+Nichijou||26|| Nichijou - 26 - Final.mkv
+Toradora!|1|19|| Toradora! S01E19 [BluRay 1080p x265 10bit][Dual Audio].mkv
+Dororo||12|2019| Dororo 2019 - 12.mkv
+Paprika|||2006| Paprika (2006) (1080p BluRay x265 HEVC 10bit AAC 5.1 Hoshi).mkv
+Perfect Blue|||1997| Perfect.Blue.1997.JAPANESE.1080p.BluRay.x264.DTS-HOSHI.mkv
+Redline|||| Redline [Dual Audio 10bit BD1080p][HEVC-x265].mkv
+Princess Mononoke|||1997| Princess Mononoke 1997.mkv
+Garden of Words|||| Garden of Words 1080p.mp4
+Kizumonogatari II Nekketsu-hen|||| [Hoshi] Kizumonogatari II - Nekketsu-hen [BD 1080p].mkv
+Gintama THE FINAL|||| [Hoshi] Gintama THE FINAL [BD 1080p].mkv
+Gintama THE FINAL|||2021| Gintama.THE.FINAL.2021.1080p.BluRay.x264-HOSHI.mkv
+Made in Abyss||13|| [Kumo] Made in Abyss - 13 (48 min) [1080p].mkv
+Black Clover||170|| [Kumo] Black Clover - 170 [1080p][Final].mkv
+Boruto Naruto Next Generations||293|| Boruto - Naruto Next Generations - 293 (1080p).mkv
+Tokyo Ghoul:re||3|| [Kumo] Tokyo Ghoul:re - 03 [720p].mkv
+Working!!!||7|| [Kumo] Working!!! - 07 [720p].mkv
+Kill la Kill||5|| [Tsuki]_Kill_la_Kill_05_[1080p].mkv
+Kill la Kill||5|| Kill_la_Kill_Ep_05_SUB_ITA.mp4
+ShingekinoKyojin||9|| ShingekinoKyojin_Ep_09_SUB_ITA.mp4
+Shingeki no Kyojin||9|| [TsukiFansub] Shingeki no Kyojin - Capitulo 09.mp4
+Dragon Ball Super||88|| Dragon Ball Super - Episode 088 - Gohan and Piccolo.mkv
+Dragon Ball Z||291|| Dragon Ball Z 291.avi
+Initial D First Stage||4|| [Tsuki] Initial D First Stage - 04 [DVD].mkv
+Lupin III Part 6||3|| [Kumo] Lupin III Part 6 - 03 (1080p).mkv
+Beastars|2|8|| BEASTARS.S02E08.DUBBED.1080p.WEBRip.x264-HOSHI.mkv
+Nana||47|| [Hoshi]Nana-47(DVD_480p).mkv
+Nana||47|| Nana-47.mkv
+Fire Force|3|1|| Fire Force (Enen no Shouboutai) S03E01 1080p.mkv
+Enen no Shouboutai San no Shou||1|| [Kumo] Enen no Shouboutai - San no Shou - 01 [1080p].mkv
+Berserk||25|1997| Berserk (1997) - Ep 25 [DVD].mkv
+Dandadan||12|| [Kumo] Dandadan [12][1080p][CHS&JPN].mp4
+Dandadan||7|| [雲字幕組] 膽大黨 Dandadan [07][1080p][繁日雙語].mp4
+Dandadan|2|7|| [雲字幕組][膽大黨 第二季][Dandadan S2][07][1080p].mp4
+Heavenly Delusion|1|6|| Heavenly Delusion - Season 1 - 06 - 100% Safe Water.mkv
+Oshi no Ko|3|2|| [Kumo] [Oshi no Ko] S3 - 02 (1080p).mkv
+Sword Art Online Alternative Gun Gale Online|2|5|| Sword Art Online Alternative - Gun Gale Online S02E05 (1080p WEB x265 Opus).mkv
+
+## Checked after the first version
+Kimetsu no Yaiba - Yuukaku-hen||11|| [Kumo] Kimetsu no Yaiba - Yuukaku-hen - 11 (1080p).mkv
+Fate⁄stay night - Unlimited Blade Works||3|| [Kumo] Fate⁄stay night - Unlimited Blade Works - 03 [BD].mkv
+Attack on Titan|4|17|2013| Attack on Titan (2013) S04E17v2 (1080p).mkv
+Isekai Quartet 3||2|| [Kumo] Isekai Quartet 3 - 02.mkv
+Ore wo Suki nano wa Omae dake ka yo||12.5|| [Kumo] Ore wo Suki nano wa Omae dake ka yo - 12.5 (1080p).mkv
+JoJos Bizarre Adventure|5|39|2012| JoJos.Bizarre.Adventure.2012.S05E39.1080p.BluRay.x264-HOSHI.mkv
+Hunter x Hunter||45|| Hunter x Hunter - 045.mkv
+Gintama.||330|| [Kumo] Gintama. - 330 [720p].mkv
+Gintama'||210|| [Kumo] Gintama' - 210 [720p].mkv
+No Game No Life||5|| [Kumo] No Game No Life - 05.mkv
+No Game No Life Zero|||| [Kumo] No Game No Life Zero [BD 1080p].mkv
+Eighty Six Part 2|1|5|| [Kumo] Eighty Six S01P02 - 05.mkv
+Tensei Shitara Slime Datta Ken Part 2|2|5|| [Kumo] Tensei Shitara Slime Datta Ken S2 Part 2 - 05.mkv
+Case Closed|1|3|| Case Closed S01E03 [Remastered] [1080p].mkv
+Little Witch Academia||14|| [Kumo] Little Witch Academia (TV) - 14 [1080p].mkv
+D.Gray-man Hallow||3|| [Kumo] D.Gray-man Hallow - 03 [720p].mkv
+Serial Experiments Lain||3|| Serial.Experiments.Lain.E03.1080p.BluRay.x265-HOSHI.mkv
+Girls und Panzer - OVA||3|| [Kumo] Girls und Panzer - OVA 3 [BD].mkv
+Mahouka - Special||2|| [Kumo] Mahouka - Special 02 [BD 1080p].mkv
+One Punch Man|2|3|| One Punch Man S2E3 720p.mp4
+Sayonara no Asa ni Yakusoku no Hana wo Kazarou|||| [Kumo] Sayonara no Asa ni Yakusoku no Hana wo Kazarou [BD 1080p][x265].mkv
+The Boy and the Heron|||2023| The Boy and the Heron 2023 1080p WEB-DL DDP5.1.mkv
+Release the Spyce||6|| [Kumo] Release the Spyce - 06 [1080p].mkv
+Rail Wars!||6|| [Kumo] Rail Wars! - 06 (TX 1280x720 x264 AAC).mp4
+Ghost in the Shell Stand Alone Complex 2nd GIG||12|| Ghost in the Shell Stand Alone Complex 2nd GIG - 12.mkv
+Macross 7||23|| [Kumo] Macross 7 - 23 [BD].mkv
+Eromanga-sensei||1|| [Kumo] Eromanga-sensei - 01 [1080p].mkv
+Bakuman. 2||13|| [Kumo] Bakuman. 2 - 13.mkv
+Persona 5 the Animation||9|| [Kumo] Persona 5 the Animation - 09.mkv
+Tonikawa|2|12|| [Kumo] Tonikawa S2 - 12 (24) [1080p].mkv
+The iDOLM@STER||20|| [Kumo] The iDOLM@STER - 20.mkv
+Kino's Journey - The Beautiful World||3|| Kino's Journey - The Beautiful World - 03.mkv
+Kino's Journey -the Beautiful World- the Animated Series|1|7|| Kino's Journey -the Beautiful World- the Animated Series S01E07 1080p.mkv
+Haikyuu!! - To the Top||25|| [Kumo] Haikyuu!! - To the Top - 25 (1080p) [HEVC] [Multi-Audio].mkv

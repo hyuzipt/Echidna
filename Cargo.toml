@@ -1,0 +1,13 @@
+[package]
+name = "echidna"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+description = "Reads the title, season and episode from anime file names"
+repository = "https://github.com/hyuzipt/Echidna"
+# Another library has this name on crates.io. This one is used from GitHub.
+publish = false
+
+[profile.release]
+lto = true
