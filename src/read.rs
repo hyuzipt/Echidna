@@ -4,7 +4,6 @@ use crate::split::{split, split_text, stem, Bracket, Token};
 use crate::words::{self, Kind, Number};
 use crate::Parsed;
 
-/// What's in a bracket.
 #[derive(Debug, Clone, Copy, PartialEq)]
 enum Inside {
     Release,
@@ -98,7 +97,6 @@ struct Found {
 
 struct Reader<'a> {
     tokens: &'a [Token],
-    /// Tokens that say the season.
     season: Vec<bool>,
     /// The first release word: the title ends here at the latest.
     limit: usize,
@@ -113,7 +111,7 @@ impl Reader<'_> {
         matches!(self.tokens.get(i), Some(Token::Dash))
     }
 
-    /// A word of the title, as far as one can tell.
+    /// Probably a word of the title.
     fn is_text(&self, i: usize) -> bool {
         self.word(i).is_some() && !self.season[i]
     }
@@ -129,12 +127,13 @@ impl Reader<'_> {
     }
 
     fn episode_number(&self, i: usize) -> Option<Number> {
-        // 1999 is a year. No show has that many episodes.
+        // 1999 is a year, not an episode (no shit)
         let n = words::number(self.word(i).filter(|_| !self.season[i])?)?;
         (n.padded || n.text.split('.').next()?.parse::<u32>().ok()? < 1900).then_some(n)
     }
 
-    /// Looks for the episode from the clearest way to write it to the vaguest.
+    // there are like 500 ways to write "episode 5" and i hate every single one
+    /// Tries the obvious ones first (S01E05), then random numbers last
     fn find(&self, season: &mut Option<u32>) -> Option<Found> {
         let all = 0..self.tokens.len();
         let one = |i: usize, number| {
@@ -299,6 +298,7 @@ fn release_start(tokens: &[Token]) -> usize {
     limit
 }
 
+// just name ur files normally i'm begging u
 fn read_tokens(tokens: &[Token]) -> Parsed {
     let mut out = Parsed::default();
     let mut r = Reader {
@@ -468,7 +468,7 @@ fn episode_title(r: &Reader, start: usize) -> String {
 
 pub fn read(name: &str) -> Parsed {
     let mut tokens = split(stem(name));
-    // A word from someone else in front of the group: "37 [Group] Show"
+    // random shit in front of the group: "37 [Group] Show"
     if let [Token::Word(_), group, Token::Word(w), ..] = tokens.as_slice() {
         if is_text_bracket(group) && words::number(w).is_none() {
             tokens.remove(0);

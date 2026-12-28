@@ -5,7 +5,6 @@ use crate::words::{self, Kind};
 #[derive(Debug, Clone, PartialEq)]
 pub enum Token {
     Word(String),
-    /// A dash on its own, between two parts of the name.
     Dash,
     Bracket(Bracket),
 }
@@ -57,6 +56,7 @@ fn closing(open: char) -> Option<char> {
     }
 }
 
+// brackets inside brackets inside brackets fun
 pub fn split(stem: &str) -> Vec<Token> {
     let chars: Vec<char> = stem.chars().map(normal).collect();
     let mut tokens = Vec::new();
@@ -65,7 +65,7 @@ pub fn split(stem: &str) -> Vec<Token> {
     while i < chars.len() {
         let c = chars[i];
         let Some(close) = closing(c) else {
-            // A closing bracket that was never opened only separates.
+            // closing bracket that was never opened, just make it a space
             text.push(if matches!(c, ']' | ')' | '}' | '」') { ' ' } else { c });
             i += 1;
             continue;
@@ -102,7 +102,6 @@ pub fn split(stem: &str) -> Vec<Token> {
     tokens
 }
 
-/// Every bracket that opens also closes.
 fn balanced(chars: &[char], open: char, close: char) -> bool {
     let count = |c| chars.iter().filter(|&&x| x == c).count();
     count(open) <= count(close)
@@ -121,7 +120,6 @@ fn bracket_words(text: &str) -> Vec<String> {
         .collect()
 }
 
-/// Cuts text without brackets into words and dashes.
 pub fn split_text(text: &str, tokens: &mut Vec<Token>) {
     let chars: Vec<char> = text.trim().chars().collect();
     let dots_are_spaces = {

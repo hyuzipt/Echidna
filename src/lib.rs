@@ -44,6 +44,7 @@ pub struct Parsed {
     pub resolution: String,
 }
 
+// echidna is the goat
 /// Reads a file name. A folder in front of it is ignored.
 pub fn parse(name: &str) -> Parsed {
     read::read(name)

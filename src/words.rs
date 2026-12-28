@@ -1,4 +1,4 @@
-//! Knows what single words mean.
+//! Word lists, and what a single word means.
 
 /// How sure it is that a word describes the release.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -12,6 +12,7 @@ pub enum Kind {
     Title,
 }
 
+// why are there so many of these
 const RELEASE: &[&str] = &[
     // where it's from
     "bd",
@@ -225,7 +226,6 @@ fn digits(s: &str) -> bool {
     !s.is_empty() && s.bytes().all(|b| b.is_ascii_digit())
 }
 
-/// v2
 pub fn version(w: &str) -> bool {
     w.strip_prefix(['v', 'V']).is_some_and(|n| n.len() <= 2 && digits(n))
 }
@@ -256,14 +256,13 @@ pub fn checksum(word: &str) -> bool {
     word.len() == 8 && word.bytes().all(|b| b.is_ascii_hexdigit())
 }
 
-/// An episode number and how it was written.
 #[derive(Debug, Clone, PartialEq)]
 pub struct Number {
     pub text: String,
-    /// Written with a zero in front, so it's surely an episode.
+    /// Has a zero in front, so definitely an episode.
     pub padded: bool,
     pub decimal: bool,
-    /// It has a version (05v2), so it's surely an episode.
+    /// 05v2, so definitely an episode.
     pub version: bool,
 }
 
@@ -316,6 +315,7 @@ pub fn number(word: &str) -> Option<Number> {
     matches!(rest, "" | "end" | "fin").then_some(n)
 }
 
+// pls just pick ONE
 /// S01E05, 1x05 or S2: season, and the episode if it's there.
 pub fn season_episode(word: &str) -> Option<(u32, Option<Number>)> {
     let w = word.trim_matches([',', ':', ';', '.']).to_ascii_lowercase();
@@ -363,7 +363,6 @@ pub fn marked_episode(word: &str) -> Option<Number> {
     None
 }
 
-/// Words that say an episode number follows.
 pub fn episode_word(word: &str) -> bool {
     matches!(
         clean(word).as_str(),
@@ -437,12 +436,13 @@ pub fn after_title(word: &str) -> bool {
     )
 }
 
-/// Chinese, which AniList doesn't know. Japanese has other letters too.
+/// only kanji = probably chinese. i don't fucking know chinese
 pub fn chinese(word: &str) -> bool {
     let han = |c: char| matches!(c, '\u{3400}'..='\u{9fff}');
     word.chars().any(han) && word.chars().all(|c| han(c) || !c.is_alphabetic())
 }
 
+// 86 is peak but who the fuck names a show after a number
 /// A number after one of these belongs to the title: Movie 3, Kaiju No. 8.
 pub fn keeps_number(word: &str) -> bool {
     matches!(

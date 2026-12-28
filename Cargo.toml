@@ -6,7 +6,7 @@ rust-version = "1.82"
 license = "MIT"
 description = "Reads the title, season and episode from anime file names"
 repository = "https://github.com/hyuzipt/Echidna"
-# Another library has this name on crates.io. This one is used from GitHub.
+# name was already taken on crates.io
 publish = false
 
 [profile.release]

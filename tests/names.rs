@@ -1,7 +1,6 @@
 use echidna::{parse, Parsed};
 
-/// The list has a title, season, episode, year and file name on each line. It
-/// explains itself.
+/// title | season | episode | year | file name
 const NAMES: &str = include_str!("names.txt");
 
 fn plain(s: &str) -> String {
@@ -116,7 +115,8 @@ fn nothing_to_read() {
     }
 }
 
-/// Broken names must never crash it: it runs inside other programs.
+// subaru died less times than this (on the test with 200k broken names)
+/// broken names no crash pls
 #[test]
 fn survives_anything() {
     let mut seed = 0x2545_f491_4f6c_dd1d_u64;
@@ -155,7 +155,7 @@ fn survives_anything() {
             assert!(e.parse::<f32>().is_ok(), "{name:?}: episode {e:?}");
         }
     }
-    // Very long ones shouldn't take long either.
+    // really long ones shouldn't be slow either
     for part in ["[", "[a]", "- 05 ", "S01E01", "第1話", "a.", "((", "05-06.", "[05]"] {
         parse(&part.repeat(2000));
     }
